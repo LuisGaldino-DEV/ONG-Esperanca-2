@@ -1,0 +1,103 @@
+Documentação Técnica – Website ONG Esperança
+
+1. Visão Geral
+
+A aplicação consiste em um website estático desenvolvido para apresentar
+informações institucionais e ações da ONG Esperança. O sistema utiliza
+HTML5, CSS3 e JavaScript sem dependências externas, garantindo
+simplicidade, performance e compatibilidade ampla.
+
+------------------------------------------------------------------------
+
+2. Arquitetura do Projeto
+
+A arquitetura é baseada na separação de responsabilidades:
+
+2.1 Estrutura de Pastas
+
+    /css
+       estilo.css
+    /js
+       scripts.js
+    /img
+       imagens otimizadas
+    /pages
+       páginas adicionais
+    index.html
+
+2.2 Tecnologias
+
+-   HTML5 para estrutura
+-   CSS3 para layout responsivo
+-   JavaScript para interatividade
+
+------------------------------------------------------------------------
+
+3. Padrões de Desenvolvimento
+
+3.1 HTML
+
+-   Semântica aplicada (header, main, section, footer)
+-   Identação e organização por blocos
+-   Separação coerente de conteúdo e estilo
+
+3.2 CSS
+
+-   Arquivo único reutilizável
+-   Uso de variáveis CSS para facilitar manutenção
+-   Classes modulares e responsivas
+
+3.3 JavaScript
+
+-   Scripts simples, não intrusivos
+-   Manipulação mínima do DOM
+-   Funções isoladas e reaproveitáveis
+
+------------------------------------------------------------------------
+
+4. Responsividade
+
+O layout utiliza: - flexbox - unidades relativas (rem, %) - breakpoints
+para mobile e desktop
+
+------------------------------------------------------------------------
+
+5. Acessibilidade
+
+Boas práticas aplicadas: - Texto alternativo em imagens - Hierarquia
+correta de headings - Contrastes adequados entre texto e fundo
+
+------------------------------------------------------------------------
+
+6. Segurança
+
+Mesmo sendo um site estático: - Não coleta dados sensíveis - Não utiliza
+bibliotecas remotas sem HTTPS - Scripts locais reduzindo risco externo
+
+------------------------------------------------------------------------
+
+7. Deploy
+
+Pode ser hospedado em: - GitHub Pages
+- Netlify
+- Vercel
+- Servidor estático padrão
+
+Processo: 1. Enviar arquivos para o repositório 2. Publicar branch
+principal 3. Configurar domínio (opcional)
+
+------------------------------------------------------------------------
+
+8. Manutenção
+
+-   Atualizar conteúdos conforme campanhas da ONG
+-   Revisar imagens e textos periodicamente
+-   Evitar CSS redundante
+-   Garantir padronização das páginas novas
+
+------------------------------------------------------------------------
+
+9. Conclusão
+
+A solução é robusta, simples, rápida e escalável.
+Atende perfeitamente ao objetivo institucional da ONG Esperança.

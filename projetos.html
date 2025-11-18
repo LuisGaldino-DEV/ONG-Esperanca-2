@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Esperança - Projetos</title>
+    <!-- CORREÇÃO 1: Caminho correto para o CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">ONG Esperança</a>
+        <nav class="main-nav" id="main-nav">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </div>
+</header>
+
+<main>
+    <!-- CORREÇÃO 2: Adicionado o <div class="container"> -->
+    <div class="container">
+
+        <div style="text-align: center; margin-bottom: var(--espaco-5);">
+            <h1>Nossos Projetos</h1>
+            <p class="lead" style="font-size: 1.25rem; color: var(--cor-texto-suave);">Conheça as iniciativas que estão mudando vidas em nossa comunidade.</p>
+        </div>
+
+        <!-- Seção dos Projetos usando Cards e Grid -->
+        <section class="grid-container" style="margin-bottom: var(--espaco-5);">
+            
+            <!-- Card do Projeto 1 -->
+            <div class="col-12 col-md-6">
+                <div class="card">
+                    
+                    <div class="card-body">
+                        <h3>Projeto Alimenta</h3>
+                        <span class="badge badge-sucesso" style="margin-bottom: 1rem;">Ativo</span>
+                        <p>Distribuição de cestas básicas mensais para famílias cadastradas, garantindo segurança alimentar.</p>
+                        <a href="#" class="btn btn-primario">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card do Projeto 2 -->
+            <div class="col-12 col-md-6">
+                <div class="card">
+                   
+                    <div class="card-body">
+                        <h3>Projeto Educa Mais</h3>
+                        <span class="badge badge-sucesso" style="margin-bottom: 1rem;">Ativo</span>
+                        <p>Aulas gratuitas de reforço escolar e informática para crianças e adolescentes da comunidade.</p>
+                        <a href="#" class="btn btn-primario">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Seção "Como Ajudar" -->
+        <section class="card" style="margin-bottom: var(--espaco-5 );">
+            <div class="card-body grid-container" style="align-items: center;">
+                <div class="col-12 col-md-8">
+                    <h2>Como Ser Voluntário</h2>
+                    <p>Sua ajuda é fundamental. Para participar, basta realizar o cadastro e escolher um projeto. Você pode ajudar na distribuição de alimentos, em aulas e atividades educativas ou em nossas ações de arrecadação.</p>
+                    <a href="cadastro.html" class="btn btn-primario">Quero ser voluntário</a>
+                </div>
+                <div class="col-12 col-md-4">
+                     <img src="./assets/img/logo-voluntario.png" alt="Voluntários ajudando" style="max-width: 250px; margin: auto;">
+                </div>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer style="background-color: #343a40; color: white; padding: var(--espaco-4) 0; text-align: center;">
+    <div class="container">
+        <p><strong>Contato:</strong> contato@ongesperanca.org | (11) 99999-0000</p>
+        <p style="margin-top: var(--espaco-2);">© 2025 ONG Esperança — Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

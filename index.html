@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Esperança - Início</title>
+    <!-- CORREÇÃO 1: Caminho correto para o CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">ONG Esperança</a>
+        <nav class="main-nav" id="main-nav"> <!-- Adicionado ID para o JS -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </div>
+</header>
+
+<!-- A tag <main> já estava correta, ótimo! -->
+<main>
+    <!-- CORREÇÃO 2: Adicionado o <div class="container"> para centralizar tudo -->
+    <div class="container">
+
+        <!-- Seção "Sobre" com layout de grid (texto e imagem lado a lado) -->
+        <section class="grid-container" style="align-items: center; margin-bottom: var(--espaco-5);">
+            <div class="col-12 col-md-6">
+                <h1>Sobre Nossa Organização</h1>
+                <p>
+                    A ONG Esperança trabalha há 10 anos transformando vidas por meio de 
+                    projetos sociais, apoio a famílias e engajamento de voluntários.
+                </p>
+                <a href="projetos.html" class="btn btn-primario">Conheça Nossos Projetos</a>
+            </div>
+            <div class="col-12 col-md-6">
+                <img id="logo" src="assets/img/logo-ong.png" alt="Logo da ONG Esperança">
+            </div>
+        </section>
+
+        <!-- Seção "Missão, Visão e Valores" com layout de grid (3 colunas) -->
+        <section style="text-align: center; margin-bottom: var(--espaco-5);">
+            <h2>Missão, Visão e Valores</h2>
+            <div class="grid-container">
+                <div class="col-12 col-md-4">
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>Missão</h3>
+                            <p>Promover inclusão social e oportunidades para comunidades em situação de vulnerabilidade.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-4">
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>Visão</h3>
+                            <p>Ser referência nacional em impacto social e transparência.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-12 col-md-4">
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>Valores</h3>
+                            <p>Integridade, respeito, empatia e responsabilidade social.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer style="background-color: #343a40; color: white; padding: var(--espaco-4) 0; text-align: center;">
+    <div class="container">
+        <p><strong>Contato:</strong> contato@ongesperanca.org | (11) 99999-0000</p>
+        <p style="margin-top: var(--espaco-2);">© 2025 ONG Esperança — Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<!-- CORREÇÃO 3: Caminho correto para o JS (se você criou a pasta 'js') -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
